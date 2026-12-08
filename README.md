@@ -1,6 +1,6 @@
 <div align="center">
 
-# Halo, saya Rahardjo 👋
+# Halo, saya Bupati Tegal 👋
 
 **Go developer dari Tegal, Indonesia — membangun gateway WhatsApp dan otomasi yang dipakai setiap hari.**
 
